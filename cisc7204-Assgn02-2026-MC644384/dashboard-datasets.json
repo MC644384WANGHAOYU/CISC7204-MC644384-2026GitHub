@@ -1,0 +1,27 @@
+[
+  {
+    "path": "module-05-practice/lab-02/Historical_Wildfires.csv",
+    "url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDeveloperSkillsNetwork-DV0101EN-SkillsNetwork/Data%20Files/Historical_Wildfires.csv",
+    "sha256": "0c2bc33c9866a7d1aa89d26bd48b42f0ac7a6274c34601588501bb84c1483048"
+  },
+  {
+    "path": "module-05-final/lab-02/automobile-sales.csv",
+    "url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/d51iMGfp_t0QpO30Lym-dw/automobile-sales.csv",
+    "sha256": "f7062232cf9151b3fee795d625b01670d195c7b78d0e99eaf033494525abda0b"
+  },
+  {
+    "path": "module-04/lab-02/airline_data.csv",
+    "url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDeveloperSkillsNetwork-DV0101EN-SkillsNetwork/Data%20Files/airline_data.csv",
+    "sha256": "6126b86812b05bef19ace489621de112aeda72b0d105cb3b03f446120a3a4494"
+  },
+  {
+    "path": "module-04/lab-03/airline_data.csv",
+    "url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDeveloperSkillsNetwork-DV0101EN-SkillsNetwork/Data%20Files/airline_data.csv",
+    "sha256": "6126b86812b05bef19ace489621de112aeda72b0d105cb3b03f446120a3a4494"
+  },
+  {
+    "path": "module-04/lab-04/airline_data.csv",
+    "url": "https://cf-courses-data.s3.us.cloud-object-storage.appdomain.cloud/IBMDeveloperSkillsNetwork-DV0101EN-SkillsNetwork/Data%20Files/airline_data.csv",
+    "sha256": "6126b86812b05bef19ace489621de112aeda72b0d105cb3b03f446120a3a4494"
+  }
+]
